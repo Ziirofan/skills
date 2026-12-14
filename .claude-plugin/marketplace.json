@@ -1,0 +1,15 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "ziirofan-skills",
+  "description": "Matthieu's personal Claude Code skills marketplace",
+  "owner": {
+    "name": "Matthieu Viera Santa Cruz"
+  },
+  "plugins": [
+    {
+      "name": "ziirofan-skills",
+      "source": "./",
+      "description": "Personal skills collection for Claude Code"
+    }
+  ]
+}

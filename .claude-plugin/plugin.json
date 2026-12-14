@@ -1,0 +1,15 @@
+{
+  "name": "ziirofan-skills",
+  "description": "Personal skills collection for Claude Code",
+  "version": "0.1.0",
+  "author": {
+    "name": "Matthieu Viera Santa Cruz"
+  },
+  "homepage": "https://github.com/Ziirofan/skills",
+  "repository": "https://github.com/Ziirofan/skills",
+  "license": "MIT",
+  "keywords": [
+    "skills",
+    "personal"
+  ]
+}
